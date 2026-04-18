@@ -197,10 +197,10 @@ Import the endpoints below and test directly via Postman.
 - 📧 shyamkumarsharma069@gmail.com
 - 📍 Bengaluru, India
 - 🔗 LinkedIn: [linkedin.com/in/shyamkumar97](https://linkedin.com/in/shyamkumar97)
-- 💻 GitHub: [github.com/Shyam97099](https://github.com/Shyam97099)
+- 💻 GitHub: [github.com/Shyam97099](https://github.com/Shyam97099/Employee-Management-System)
 
 ---
 
 ## ⭐ Support
 
-If you find this project helpful, please give it a ⭐ on [GitHub](https://github.com/Shyam97099)!
+If you find this project helpful, please give it a ⭐ on [GitHub](https://github.com/Shyam97099/Employee-Management-System)!
